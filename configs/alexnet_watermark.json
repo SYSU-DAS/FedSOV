@@ -1,0 +1,11 @@
+{
+  "model": "AlexNet",
+  "embed_target": "normalization_scale",
+  "layers": {
+    "conv1": false,
+    "conv2": false,
+    "conv3": true,
+    "conv4": true,
+    "conv5": true
+  }
+}

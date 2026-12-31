@@ -1,0 +1,22 @@
+{
+  "model": "ResNet18",
+  "embed_target": "normalization_scale",
+  "layers": {
+    "layer1": {
+      "block0": { "conv1": false, "conv2": false },
+      "block1": { "conv1": false, "conv2": false }
+    },
+    "layer2": {
+      "block0": { "conv1": false, "conv2": false, "shortcut": false },
+      "block1": { "conv1": false, "conv2": false }
+    },
+    "layer3": {
+      "block0": { "conv1": false, "conv2": false, "shortcut": false },
+      "block1": { "conv1": false, "conv2": false }
+    },
+    "layer4": {
+      "block0": { "conv1": true, "conv2": true, "shortcut": false },
+      "block1": { "conv1": true, "conv2": true }
+    }
+  }
+}
